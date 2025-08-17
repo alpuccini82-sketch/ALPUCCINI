@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PUCCINI — Jogo da Memória da Tabuada</title>
+  <meta name="description" content="PUCCINI: Jogo da Memória para aprender a tabuada de 2 a 9, com três níveis e 2 jogadores." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>PUCCINI</h1>
+    <p class="subtitle">Jogo da Memória da Tabuada (2 a 9)</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="levels">
+        <span>Nível:</span>
+        <button data-level="4" class="btn">Fácil (até 4)</button>
+        <button data-level="7" class="btn">Médio (até 7)</button>
+        <button data-level="9" class="btn primary">Difícil (até 9)</button>
+      </div>
+      <div class="actions">
+        <button id="restart" class="btn outline">Reiniciar</button>
+      </div>
+    </section>
+
+    <section class="scoreboard">
+      <div class="score" id="p1">Jogador 1: <strong>0</strong></div>
+      <div class="turn" id="turno">Vez do Jogador 1</div>
+      <div class="score" id="p2">Jogador 2: <strong>0</strong></div>
+    </section>
+
+    <section class="board">
+      <div class="column">
+        <h2>Multiplicações <span class="pill green">M</span></h2>
+        <div id="gridM" class="grid"></div>
+      </div>
+      <div class="column">
+        <h2>Resultados <span class="pill blue">R</span></h2>
+        <div id="gridR" class="grid"></div>
+      </div>
+    </section>
+
+    <section class="howto">
+      <details>
+        <summary>Como jogar (regras tradicionais)</summary>
+        <ol>
+          <li>Escolha um <strong>nível</strong> (Fácil, Médio ou Difícil).</li>
+          <li>Na sua vez, vire <em>primeiro</em> uma carta verde de <strong>Multiplicações</strong> (M).</li>
+          <li>Em seguida, tente achar o <strong>Resultado</strong> (R) correspondente do outro lado.</li>
+          <li>Se acertar o par, você ganha 1 ponto, retira as duas cartas do tabuleiro e joga de novo.</li>
+          <li>Se errar, as cartas voltam a ficar fechadas e passa a vez.</li>
+          <li>Ganha quem fizer mais pares quando acabarem as cartas.</li>
+        </ol>
+        <p><small>Conjunto completo (Difícil): 36 multiplicações únicas (usando comutatividade) e 36 resultados — total de 72 peças.</small></p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>PUCCINI — gratuito para uso educacional.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

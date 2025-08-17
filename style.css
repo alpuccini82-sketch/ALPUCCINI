@@ -1,0 +1,59 @@
+/* Estilo tradicional: tipografia clássica, cores sóbrias e foco no conteúdo */
+:root{
+  --green:#2e7d32;
+  --green-2:#377f3c;
+  --blue:#1565c0;
+  --blue-2:#1a69c7;
+  --paper:#faf7f0;
+  --ink:#222;
+  --line:#d9d4c7;
+  --accent:#b08968;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);font:16px/1.4 Georgia, 'Times New Roman', serif}
+.topbar{padding:16px 20px;border-bottom:2px solid var(--line);text-align:center;background:#fff8f0}
+.topbar h1{margin:0;font-size:40px;letter-spacing:1px}
+.subtitle{margin:4px 0 0;color:#444}
+
+.container{max-width:1100px;margin:0 auto;padding:16px}
+.controls{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.levels{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.levels span{font-weight:bold;margin-right:8px}
+.actions{display:flex;gap:8px}
+
+.btn{border:1px solid var(--ink);background:#fff;padding:8px 12px;border-radius:10px;cursor:pointer}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn.outline{background:transparent}
+
+.scoreboard{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin:10px 0 18px;gap:10px}
+.score{background:#fff;border:1px solid var(--line);padding:10px;border-radius:12px;text-align:center}
+.turn{font-weight:bold}
+
+.board{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.column h2{margin:0 0 8px 0;display:flex;align-items:center;gap:8px}
+.pill{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:999px;color:#fff;font-weight:bold}
+.pill.green{background:var(--green)}
+.pill.blue{background:var(--blue)}
+
+.grid{display:grid;gap:10px;grid-template-columns:repeat(6, 1fr)}
+@media (max-width: 900px){ .grid{grid-template-columns:repeat(4, 1fr)} }
+@media (max-width: 600px){ .grid{grid-template-columns:repeat(3, 1fr)} }
+
+.card{position:relative;display:flex;align-items:center;justify-content:center;height:76px;border-radius:12px;
+  border:1px solid var(--ink);background:#fff;cursor:pointer;user-select:none;box-shadow:2px 2px 0 #00000015}
+.card.m{background:linear-gradient(#f3fff3,#ecffec);border-color:var(--green)}
+.card.r{background:linear-gradient(#f0f6ff,#e8f1ff);border-color:var(--blue)}
+.card.hidden{
+  background:#ddd;
+}
+.card .face{font-weight:bold;font-size:22px}
+.card.m .face{color:var(--green)}
+.card.r .face{color:var(--blue)}
+.card.revealed{outline:3px solid #00000025}
+.card.matched{visibility:hidden}
+
+.footer{padding:16px 20px;text-align:center;border-top:2px solid var(--line);margin-top:18px;background:#fff}
+.howto details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px}
+.howto summary{cursor:pointer;font-weight:bold}
